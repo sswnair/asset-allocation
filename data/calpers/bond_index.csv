@@ -1,0 +1,11 @@
+effective,segment,weight,index,document,page
+2007-06-01,Long Treasuries,0.4,Bloomberg AIP LGOV7+,study-2022,7
+2007-06-01,Mortgage bonds,0.3,Bloomberg AIP Long Liability MBS,study-2022,7
+2007-06-01,Investment grade corporates,0.24,Bloomberg AIP Long Liability Corp ex Sov,study-2022,7
+2007-06-01,High yield,0.03,Bloomberg AIP Long Liability HY Cash Pay,study-2022,7
+2007-06-01,Sovereigns,0.03,Bloomberg AIP Long Liability Sovereign,study-2022,7
+2022-10-01,Long Treasuries,0.22,Bloomberg AIP LGOV7+,study-2022,7
+2022-10-01,Mortgage bonds,0.22,Bloomberg AIP Long Liability MBS,study-2022,7
+2022-10-01,Investment grade corporates,0.17,Bloomberg AIP Long Liability Corp ex Sov,study-2022,7
+2022-10-01,High yield,0.17,Bloomberg AIP Long Liability HY Cash Pay,study-2022,7
+2022-10-01,Sovereigns,0.22,Bloomberg AIP Long Liability Sovereign,study-2022,7
